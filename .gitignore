@@ -1,0 +1,71 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.buildlog/
+.history
+.svn/
+migrate.cfg
+
+# IntelliJ Related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains editor settings and configurations for debugging and
+# running the app. You should check in settings.json so that the execution configurations
+# are shared with your team.
+.vscode/
+
+# Flutter/Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+/build/
+
+# Web related
+doc/api/
+.eslintcache
+
+# Symbol database for VS Code Dart plugin
+.analyzer_shared/
+
+# Android related
+**/android/**/local.properties
+**/android/key.properties
+**/android/app/**/google-services.json
+**/android/.gradle
+**/android/app/src/dev/google-services.json
+**/android/app/src/staging/google-services.json
+**/android/app/src/prod/google-services.json
+*.jks
+*.keystore
+
+# iOS related
+**/ios/Flutter/.flutter-plugins
+**/ios/Flutter/.flutter-plugins-dependencies
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/flutter_export_environment.sh
+**/ios/Flutter/flutter_plugins.cmake
+**/ios/config/dev/GoogleService-Info.plist
+**/ios/config/staging/GoogleService-Info.plist
+**/ios/config/prod/GoogleService-Info.plist
+**/ios/.symlinks/
+**/ios/Pods/
+**/ios/.xcworkspace/
+**/.xcworkspace/
+**/ios/Podfile.lock
+**/ios/Runner/sdk_info.json
+
+# Environment / Secret Configurations
+.env
+.env.*
+!.env.example
+/lib/core/firebase/firebase_options_*.dart

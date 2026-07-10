@@ -1,0 +1,31 @@
+{
+  "@@locale": "en",
+  "appTitle": "Budgetly",
+  "@appTitle": {
+    "description": "The title of the application"
+  },
+  "dashboardTitle": "Dashboard",
+  "@dashboardTitle": {
+    "description": "Title shown on the main dashboard tab"
+  },
+  "transactionsTitle": "Transactions",
+  "@transactionsTitle": {
+    "description": "Title shown on the transactions list tab"
+  },
+  "analyticsTitle": "Analytics",
+  "@analyticsTitle": {
+    "description": "Title shown on the analytics tab"
+  },
+  "budgetsTitle": "Budgets",
+  "@budgetsTitle": {
+    "description": "Title shown on the budgets tab"
+  },
+  "goalsTitle": "Goals",
+  "@goalsTitle": {
+    "description": "Title shown on the goals tab"
+  },
+  "settingsTitle": "Settings",
+  "@settingsTitle": {
+    "description": "Title shown on the settings tab"
+  }
+}
